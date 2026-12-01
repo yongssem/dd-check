@@ -1118,6 +1118,18 @@ td { border-bottom-color: #c8c0ae; }
 .dialog.side-dialog { margin-right: 25px; }
 .dialog-footer { flex-wrap: wrap; }
 .restore-counts div { border: 1.5px solid var(--ink); border-radius: 13px; }
+.update-history {
+  margin: 0 0 16px;
+  border: 2px solid var(--ink);
+  border-radius: 14px;
+  padding: 0 12px;
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+}
+.update-history summary { padding: 8px 0; cursor: pointer; font-weight: 700; }
+.update-history summary:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.update-history ul { margin: 0 0 12px; padding-left: 22px; line-height: 1.6; }
 .app-footer {
   margin-top: 36px; padding: 24px 0 8px;
   border-top: 2px solid var(--ink); text-align: right;
