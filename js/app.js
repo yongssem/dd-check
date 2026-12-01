@@ -379,7 +379,25 @@ function render() {
         ),
       ),
     );
-  if (state.view === "calendar") renderCalendar(main);
+  if (state.view === "calendar") {
+    const lastUpdate = el("time", "", "2026.12.02");
+    lastUpdate.dateTime = "2026-12-02";
+    const previous = el("time", "", "2026.11.19");
+    previous.dateTime = "2026-11-19";
+    add(
+      main,
+      add(
+        el("details", "update-history"),
+        add(el("summary"), "업데이트 내역 · ", lastUpdate),
+        add(
+          el("ul"),
+          el("li", "", "첫 화면에서 마지막 업데이트 날짜와 내역을 볼 수 있어요."),
+          add(el("li"), previous, " · 개인정보처리방침과 아동보호 안내를 추가했어요."),
+        ),
+      ),
+    );
+    renderCalendar(main);
+  }
   else if (state.view === "statistics") renderStatistics(main);
   else if (state.view === "students") renderStudents(main);
   else renderSettings(main);
